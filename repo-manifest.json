@@ -1,0 +1,118 @@
+{
+  "event": {
+    "name": "hack27",
+    "slug": "hack27",
+    "repo": "hack27",
+    "topics": [
+      "solution-centre",
+      "hack27",
+      "microsoft-teams",
+      "microsoft-forms",
+      "youtube",
+      "hackathon",
+      "innovation",
+      "solution-design",
+      "pitching",
+      "judging",
+      "challenge1",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "ndas",
+      "workplace-harassment",
+      "policy-reform",
+      "data-evidence",
+      "advocacy",
+      "next-js"
+    ],
+    "technologies": [
+      "Microsoft Teams",
+      "Microsoft Forms",
+      "YouTube",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "LLM",
+      "Tailwind CSS",
+      "Power BI",
+      "Microsoft Excel",
+      "PowerPoint",
+      "Python",
+      "Jupyter",
+      "pandas",
+      "scikit-learn",
+      "XGBoost",
+      "SHAP",
+      "NumPy",
+      "SciPy",
+      "matplotlib",
+      "Streamlit",
+      "Plotly",
+      "Ollama",
+      "AI",
+      "large-language-models",
+      "Microsoft 365",
+      "local-ai-models"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "Speak Out Revolution \u2013 Breaking the Silence",
+      "challenge_description": "This challenge, presented by Speak Out Revolution, focuses on uncovering compelling, data\u2011driven evidence that demonstrates the real harm caused by the misuse of non\u2011disclosure agreements (NDAs) in cases of workplace bullying, harassment and abuse. Participants are asked to analyse and visualise anonymised survey data to reveal patterns of NDA misuse across organisations, sectors and geographies, producing robust insights that can support survivor\u2011centred legislative reform in the UK and internationally.",
+      "challenge_slug": "challenge1",
+      "team_name": "NDA Statistical Evidence",
+      "team_slug": "d",
+      "name": "hack27-nda-statistical-evidence",
+      "child_repo_path": "submissions/hack27-challenge1-d",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack27-nda-statistical-evidence.git",
+      "description": "NDA Statistical Evidence focused on rigorous statistical testing of the Speak Out Survey data to establish clear associations between NDA use, reporting outcomes and experienced harm. The team prioritised transparent, reproducible analysis to support credible, evidence\u2011led policy arguments.",
+      "key_outcomes": "Strengthens confidence in NDA reform debates by providing statistically grounded evidence of relationships between NDAs, reporting processes and harmful outcomes, reducing reliance on anecdotal interpretation.",
+      "important_files": [
+        {
+          "path": "Solution/stats_tests.ipynb",
+          "purpose": "Notebook performing statistical tests and exploratory analysis on synthetic Speak Out Survey data to identify significant relationships linked to NDA use."
+        }
+      ],
+      "required_fields": {
+        "summary": "A statistically focused analysis demonstrating how NDA use and reporting mechanisms correlate with harmful workplace outcomes.",
+        "problem": "Policy discussions often lack statistically robust evidence linking NDAs and reporting processes to concrete harm.",
+        "approach": "Apply exploratory data analysis and chi\u2011square statistical testing to survey data to identify significant associations.",
+        "deliverables": "Reproducible Jupyter notebook containing cleaned data exploration, statistical tests and supporting charts."
+      },
+      "thumbnail_path": "",
+      "topics": [
+        "solution-centre",
+        "hack27",
+        "challenge1",
+        "python",
+        "jupyter",
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "ndas",
+        "statistical-analysis",
+        "survey-data",
+        "policy-evidence",
+        "workplace-harassment"
+      ],
+      "technologies": [
+        "Python",
+        "Jupyter",
+        "pandas",
+        "NumPy",
+        "SciPy",
+        "matplotlib"
+      ],
+      "members": []
+    }
+  ]
+}
